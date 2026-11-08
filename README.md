@@ -189,7 +189,7 @@ See [`docs/troubleshooting.md`](docs/troubleshooting.md) for more.
 - The map is static, and there are no moving obstacles in the demo.
 - Ideas for taking it further:
   - Tune costmap inflation and controller settings for the narrow doorways
-  - Run a multi-room patrol with the Nav2 waypoint follower
+  - Run a multi room patrol with the Nav2 waypoint follower
   - Write a small client that sends goals through the `NavigateToPose` action
   - Add moving obstacles to test dynamic replanning
   - Port the world to a current Gazebo release
